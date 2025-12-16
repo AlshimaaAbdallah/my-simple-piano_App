@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:my_simple_piano/components/key_builder.dart';
+import 'package:my_simple_piano/components/key_component.dart';
 import 'package:my_simple_piano/models/key_model.dart';
 
 List<KeyModel> keysList = [
@@ -12,8 +12,8 @@ List<KeyModel> keysList = [
   KeyModel(color: Color(0xffA227AD), sound: "note7.wav"),
 ];
 
-class HomePage extends StatelessWidget {
-  const HomePage({super.key});
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -28,9 +28,9 @@ class HomePage extends StatelessWidget {
         ),
       ),
       body: Column(
-        children: List.generate(keysList.length, (index) {
-          return KeyBuilder(keyModel: keysList[index]);
-        }),
+        children: keysList.map((index) {
+          return Key_component(keyModel: index);
+        }).toList(),
       ),
     );
   }

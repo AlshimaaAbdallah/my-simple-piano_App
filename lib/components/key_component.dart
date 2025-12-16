@@ -4,8 +4,8 @@ import 'package:audioplayers/audioplayers.dart';
 
 final player = AudioPlayer();
 
-class KeyBuilder extends StatelessWidget {
-  const KeyBuilder({super.key, required this.keyModel});
+class Key_component extends StatelessWidget {
+  const Key_component({super.key, required this.keyModel});
   final KeyModel keyModel;
   @override
   Widget build(BuildContext context) {
